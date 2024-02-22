@@ -2,9 +2,9 @@ Lawrence Problem-Solving Methods.
 
 Methodology frame work
 
-* Define problem
+* Define the problem
 * Make a problem statement
-* Solution
+* Find what Solution
 
 Steps to finding a solution to the problem
 
